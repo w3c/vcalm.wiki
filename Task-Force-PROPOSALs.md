@@ -1,0 +1,28 @@
+This is a running list of proposals, sorted in dependency and then priority order.
+
+1. PROPOSAL: Create documented data flow diagrams and place them in the Use Case document.
+2. PROPOSAL: Use Juan's Use Cases and requirements document as a starting point.
+3. PROPOSAL: Create 3 VC HTTP API ReSpec specifications (e.g., Issuing, Verification, Presentation) in addition to the existing OAS file.
+4. PROPOSAL: Create 1 ReSpec specification in addition to separating the existing OAS files into modular components.
+5. PROPOSAL: Restructure the OAS specification into multiple json / yaml files, reusing JSON Schema and Tags.
+6. PROPOSAL: Identify a Lead Editor and 1-2 supporting Editors for each major section in the specification.
+7. PROPOSAL: Identify a single Lead Editor for the work item, and define their responsibilities formally. 
+
+With respect to the VC Issuer HTTP API specification:
+
+8. PROPOSAL: The VC Issuer is a [GNAP Resource Server (RS)](https://www.ietf.org/archive/id/draft-ietf-gnap-resource-servers-00.html).
+9. PROPOSAL: The VC Issuer SHOULD allow the VC Subject to use a [GNAP Authorization Server (AS)](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-05.html), as their agent.
+10. PROPOSAL: The VC Issuer MUST allow the VC Subject or their agent to designate a GNAP RS as the VC Holder.
+11. PROPOSAL: The VC Issuer MAY restrict the VC Subject's choice of Holder RS based on certification requirements including federation.
+12. PROPOSAL: The interaction between Subject AS and VC Holder is out of scope for the VC Issuer HTTP API specification.
+
+With respect to the VC Verifier HTTP API specification:
+
+13. PROPOSAL: The VC Verifier is a [GNAP client](https://www.ietf.org/archive/id/draft-ietf-gnap-core-protocol-05.html).
+14. PROPOSAL: The VC Verifier MAY restrict the VC Subject's choice of Holder RS based on certification requirements including federation. 
+15. PROPOSAL: The interaction between Subject AS and VC Holder is out of scope for the VC Verifier HTTP API specification.
+
+With respect to VC Holders:
+
+16. PROPOSAL: A VC Holder that does not support HTTP is out of scope for the VC Issuer HTTP API or VC Verifier HTTP API specifications.
+17. PROPOSAL: A separate informational document can be created that describes the use of GNAP for non-HTTP transports and may be referenced in the VC Issuer and VC Verifier specifications.
