@@ -28,3 +28,11 @@ With respect to VC Holders:
 
 16. PROPOSAL: A VC Holder that does not support HTTP is out of scope for the VC Issuer HTTP API or VC Verifier HTTP API specifications.
 17. PROPOSAL: A separate informational document can be created that describes the use of GNAP for non-HTTP transports and may be referenced in the VC Issuer and VC Verifier specifications.
+
+Old Proposals that reached consensus:
+
+* 2021-04-22:
+  * RESOLVED: Create a use cases and requirements document.
+  * RESOLVED: We will strive to assign one primary Editor and one secondary Editor (like peer programming) to the VC HTTP API Use Cases Document with well defined responsibilities associated with the position.
+* 2021-04-29:
+  * RESOLVED: Use the use case template in Juan's Google Doc and Google Docs to collect use cases.
