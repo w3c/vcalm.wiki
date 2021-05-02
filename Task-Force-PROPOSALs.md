@@ -31,8 +31,8 @@ With respect to VC Holders:
 
 Old Proposals that reached consensus:
 
-* 2021-04-22:
+* [2021-04-22](https://w3c-ccg.github.io/meetings/2021-04-22-vchttpapi/):
   * RESOLVED: Create a use cases and requirements document.
   * RESOLVED: We will strive to assign one primary Editor and one secondary Editor (like peer programming) to the VC HTTP API Use Cases Document with well defined responsibilities associated with the position.
-* 2021-04-29:
+* [2021-04-29](https://meet.w3c-ccg.org/archives/w3c-ccg-vchttpapi-2021-04-29-irc.log):
   * RESOLVED: Use the use case template in Juan's Google Doc and Google Docs to collect use cases.
