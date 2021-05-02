@@ -1,3 +1,5 @@
+NOTE: When editing this page, DO NOT renumber the proposals. Always start the list entry with a number that is one greater than the existing highest numbered proposal.
+
 This is a running list of proposals, sorted in dependency and then priority order.
 
 1. PROPOSAL: Create documented data flow diagrams and place them in the Use Case document.
