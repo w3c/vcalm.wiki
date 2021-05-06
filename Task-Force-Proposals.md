@@ -17,6 +17,7 @@ With respect to the VC Issuer HTTP API specification:
 10. PROPOSAL: The VC Issuer MUST allow the VC Subject or their agent to designate a GNAP RS as the VC Holder.
 11. PROPOSAL: The VC Issuer MAY restrict the VC Subject's choice of Holder RS based on certification requirements including federation.
 12. PROPOSAL: The interaction between Subject AS and VC Holder is out of scope for the VC Issuer HTTP API specification.
+18. PROPOSAL: Create a VC HTTP API specification in ReSpec format so that we can document and iterate on the current client-server HTTP protocol for the purposes of issuing a Verifiable Credential.
 
 With respect to the VC Verifier HTTP API specification:
 
