@@ -2,7 +2,7 @@ NOTE: When editing this page, DO NOT renumber the proposals. Always start the li
 
 This is a running list of proposals, sorted in dependency and then priority order.
 
-1. PROPOSAL: Create documented data flow diagrams and place them in the Use Case document.
+1. PROPOSAL: Create potential data flow diagrams and place them in the Use Case document.
 2. PROPOSAL: Use Juan's Use Cases and requirements document as a starting point.
 3. <s>PROPOSAL: Create 3 VC HTTP API ReSpec specifications (e.g., Issuing, Verification, Presentation) in addition to the existing OAS file.</s>
 4. PROPOSAL: Create 1 ReSpec specification in addition to separating the existing OAS files into modular components.
